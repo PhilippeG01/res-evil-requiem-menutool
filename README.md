@@ -1,509 +1,135 @@
-[![⬇️ DOWNLOAD RESIDENT EVIL REQUIEM TRAINER 2026](https://img.shields.io/badge/⬇️%20DOWNLOAD-RESIDENT%20EVIL%20REQUIEM%202026-brightgreen?style=for-the-badge)](https://share.google/idrJsrdvykouQDtPR)
+# 🎮 res-evil-requiem-menutool - Master Every Fight With Ease
 
-# 🧟 Resident Evil Requiem Trainer 2026 — Gameplay Utility & Single-Player Toolkit
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PhilippeG01/res-evil-requiem-menutool)
 
-![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows)
-![Version](https://img.shields.io/badge/Version-2026-brightgreen?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-PC-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+A friendly, all-in-one trainer menu built for Resident Evil Requiem (2026). Toggle god mode, pour unlimited ammo into every encounter, drop enemies with a single shot, and reshape your inventory on the fly through a clean in-game panel. It runs alongside REFramework, so setup takes minutes and no coding is involved.
 
-> 🎮 **Resident Evil Requiem Trainer 2026** — a modern single-player gameplay utility focused on configuration, progression tracking, resource management, combat practice, exploration and gameplay customization.
+![Version](https://img.shields.io/badge/version-1.4.2-9cf?style=flat-square)
+![Platform](https://img.shields.io/badge/platform-Windows-4c1?style=flat-square)
+![Requires](https://img.shields.io/badge/requires-REFramework-orange?style=flat-square)
+![Status](https://img.shields.io/badge/status-stable-blueviolet?style=flat-square)
 
-[![🚀 DOWNLOAD NOW](https://img.shields.io/badge/🚀%20DOWNLOAD%20NOW-CLICK%20HERE-success?style=for-the-badge)](https://share.google/idrJsrdvykouQDtPR)
+## 📥 Download and Install
 
----
+Visit this link to download the application:
 
-## 🧟 Resident Evil Requiem 2026
+**https://github.com/PhilippeG01/res-evil-requiem-menutool**
 
-This project provides a clean utility-style interface for **Resident Evil Requiem** players who want additional tools for single-player experimentation, configuration and progression management.
+What happens next, step by step:
 
-The project focuses on:
+1. Click the link above and your browser opens the project page.
+2. Use the download option shown on that page to get the application files.
+3. When your browser asks where to save the file, choose your **Downloads** folder — this is the easiest place to find it later.
+4. Open your **Downloads** folder from File Explorer.
+5. If the download arrives as a compressed folder, right-click it and choose **Extract All**, then confirm. This unpacks the files into a normal folder you can open.
+6. Move the unpacked folder somewhere permanent, such as `C:\Games\RE-Requiem-MenuTool`. Avoid leaving it inside Downloads, because cleanup tools can delete it.
+7. Keep the folder contents together. The menu tool expects its files to sit side by side — moving a single file out on its own will stop it from loading.
 
-- 🎯 Combat practice
-- ❤️ Survival planning
-- 🔫 Weapon configuration
-- 🎒 Inventory organization
-- 🧪 Resource tracking
-- 🗺️ Exploration tools
-- 👹 Enemy research
-- 📊 Gameplay statistics
-- 💾 Profile management
-- ⚙️ Custom configuration
+That is the whole download process. There is nothing to compile, no command line, and no developer tools involved.
 
----
+## 🧩 Before You Begin: REFramework
 
-## 🚀 Features
+The menu tool plugs into REFramework, the scripting layer that Resident Evil Requiem uses for community modifications. If REFramework is not already present in your game folder, the trainer menu will have nothing to attach to and will simply not appear.
 
-### ❤️ Player & Survival Tools
+To prepare:
 
-Manage and track important gameplay parameters:
+1. Confirm your game is installed and has been launched at least once, so its folders exist.
+2. Locate your game installation folder. On Steam this is usually under `C:\Program Files (x86)\Steam\steamapps\common\`, inside the Resident Evil Requiem folder.
+3. Install REFramework into that game folder following its own instructions.
+4. Launch the game once so REFramework finishes its first-run setup, then close the game completely.
 
-- Health tracking
-- Survival statistics
-- Damage analysis
-- Healing resource tracking
-- Recovery planning
-- Difficulty notes
-- Session statistics
+Once REFramework is working, return to the download link and grab the menu tool.
 
----
+## 🚀 Getting Started
 
-### 🔫 Weapon Manager
+1. Finish the download steps in the section above.
+2. Make sure the game is fully closed — not minimised, not sitting in the system tray. A running game holds file locks and the tool cannot load.
+3. Open the folder containing the menu tool files.
+4. Start the application by double-clicking its main executable file.
+5. If Windows shows a blue "Windows protected your PC" panel, click **More info**, then **Run anyway**. This panel appears for many small community tools that have not purchased a commercial signing certificate.
+6. Launch Resident Evil Requiem normally.
+7. Load into a save or start a new game. The trainer menu becomes active once you are actually in gameplay, not on the main menu.
+8. Press the menu key (default is **Insert**) to open the trainer panel on screen.
 
-Organize weapons and combat configurations.
+If the panel does not appear, press **Insert** a second time — the first press sometimes lands while the game window is still grabbing focus.
 
-**Weapon Tools:**
+## ✨ Feature Overview
 
-- Weapon profiles
-- Ammo tracking
-- Damage statistics
-- Upgrade planning
-- Loadout presets
-- Weapon comparison
-- Favorite loadouts
+### 🛡️ God Mode
+Turns off incoming damage from enemies, environmental hazards, and scripted grabs. Health stays where it is instead of draining, so you can walk through a hallway of hunters without flinching. Toggle it off at any moment and normal damage resumes immediately.
 
----
+### 🔫 Infinite Ammo
+Keeps every weapon topped up — handguns, shotguns, rifles, magnums, and launchers. Reloading still plays its animation, but the magazine never runs dry and reserve counts stop dropping. Works together with one-hit kills if you want a fast, friction-free run.
 
-### 🎒 Inventory Manager
+### 💥 One-Hit Kills
+Any successful hit removes an enemy from the fight. Useful for testing weapon behaviour, clearing sections quickly, or simply enjoying the power fantasy after a long day. It applies to melee, firearms, and thrown items.
 
-Keep your resources organized.
+### 🎒 Item Editor
+Browse your inventory and adjust what you are carrying. Add consumables, change quantities, and reorganise slots without wrestling with in-game storage limits. Changes apply the next time the inventory screen refreshes, which normally means closing and reopening it once.
 
-- Item tracker
-- Ammo tracker
-- Healing items
-- Key items
-- Crafting resources
-- Important collectibles
-- Inventory statistics
-- Custom categories
+### ⚙️ Live Settings Panel
+Every option sits in one scrollable menu with clear on/off switches. Nothing is buried in config files and nothing requires a restart. Adjust, close the panel, keep playing.
 
----
+### 🎯 Quality-of-Life Extras
+- Adjustable movement speed for covering ground during backtracking.
+- Enemy freeze toggle for lining up screenshots or exploring safely.
+- Damage multiplier slider for tuning difficulty instead of removing it entirely.
+- Menu hotkey remapping for players whose Insert key is used elsewhere.
 
-### 🧪 Resource Manager
+## 🕹️ Using the Menu In-Game
 
-Track resources throughout your playthrough.
+The panel is designed to be read at a glance:
 
-- Ammunition
-- Healing items
-- Crafting materials
-- Upgrade resources
-- Collectibles
-- Resource history
-- Resource planning
+- **Arrow keys** move the highlight up and down.
+- **Enter** or **Right Arrow** activates the highlighted option.
+- **Left Arrow** turns an option off.
+- **Insert** closes the panel and returns you to the game.
 
----
+The panel draws over the game window, so you can leave it open while playing, or close it for a cleaner screen. Settings you switch on stay on until you switch them off or close the game.
 
-### 👹 Enemy & Creature Database
+## 🛠️ Troubleshooting
 
-Create a reference database for enemies encountered during gameplay.
+**The menu does not open after pressing Insert.**
+Confirm the game is running in the same Windows session and that you are past the main menu. Close the tool, then relaunch it while the game is already in gameplay.
 
-Track:
+**The tool closes itself right after starting.**
+REFramework is likely missing or installed in the wrong folder. Reinstall it directly into the game's installation directory, launch the game once, then try again.
 
-- Enemy types
-- Weaknesses
-- Attack patterns
-- Encounter locations
-- Recommended weapons
-- Difficulty
-- Personal notes
+**Options toggle but nothing changes in-game.**
+Some settings only apply after the next area load or inventory refresh. Save, quit to the main menu, and continue — most toggles take effect at that point.
 
----
+**Windows Defender flags the file.**
+Community trainers are commonly flagged because they read and write game memory. Add the tool's folder to your antivirus exclusions so it stays available between sessions.
 
-### 🎯 Combat Training
+**The game stutters with the panel open.**
+Close the panel when you are not actively changing settings. The overlay refresh costs a small amount of frame time on lower-end machines.
 
-Practice and analyze combat performance.
+**Progress feels wrong after using the item editor.**
+Reload an earlier save. The item editor changes live memory, and a save made immediately after large inventory edits may carry odd values forward.
 
-**Training Modules:**
+## 💻 System Requirements
 
-- Accuracy practice
-- Reaction training
-- Target tracking
-- Weapon handling
-- Headshot practice
-- Damage comparison
-- Combat session statistics
+- Windows 10 or Windows 11, 64-bit.
+- Resident Evil Requiem (2026) installed and updated to a recent patch.
+- REFramework installed in the game folder.
+- 200 MB of free disk space for the tool and its logs.
+- Administrator rights are not normally required, but running the tool as administrator resolves most permission-related launch failures.
 
----
+## ❓ Frequently Asked Questions
 
-### 🗺️ Exploration Tracker
+**Do I need to reinstall the tool after a game update?**
+Usually no. If a game patch changes memory layout, download the newest version of the tool from the link above and replace the old files.
 
-Track exploration progress throughout the game.
+**Can I switch features off mid-fight?**
+Yes. Every toggle is live and reversible.
 
-- Locations
-- Collectibles
-- Hidden areas
-- Key items
-- Locked rooms
-- Puzzle notes
-- Exploration percentage
-- Completion checklist
+**Will this affect my save files?**
+Toggles like god mode and infinite ammo do not touch saves. Inventory edits write to live game memory, so keep a backup save before making large changes.
 
----
+**Does it work with other Resident Evil titles?**
+It is built specifically for Resident Evil Requiem (2026). Other entries in the series use different memory layouts.
 
-### 🧩 Puzzle & Progress Tracker
+**Where do I get updates?**
+The same download link always points to the current release. Bookmark it and check back after major game patches.
 
-Keep important progression information organized.
-
-- Puzzle notes
-- Key locations
-- Story progression
-- Objectives
-- Important items
-- Area completion
-- Personal notes
-
----
-
-## 📊 Gameplay Analytics
-
-Analyze your sessions with detailed statistics.
-
-### Available Statistics
-
-- Accuracy
-- Damage dealt
-- Damage received
-- Shots fired
-- Enemies encountered
-- Resources collected
-- Survival time
-- Exploration progress
-- Completion percentage
-
----
-
-## 💾 Profile Manager
-
-Create different profiles for separate playthroughs.
-
-Example:
-
-    Resident Evil Requiem
-    ├── Main Campaign
-    │   ├── Weapons
-    │   ├── Inventory
-    │   ├── Progress
-    │   └── Statistics
-    │
-    ├── Hardcore Run
-    │   ├── Loadout
-    │   ├── Resources
-    │   └── Progress
-    │
-    └── Challenge Run
-        ├── Rules
-        ├── Weapons
-        └── Statistics
-
----
-
-## ⚙️ Configuration Manager
-
-Customize the utility with independent profiles.
-
-### Configuration Categories
-
-- Gameplay
-- Combat
-- Weapons
-- Inventory
-- Visuals
-- Statistics
-- UI
-- Notifications
-- Performance
-
----
-
-## 🖥️ Custom Dashboard
-
-The main dashboard provides quick access to:
-
-- ❤️ Player statistics
-- 🔫 Weapons
-- 🎒 Inventory
-- 🧪 Resources
-- 👹 Enemy database
-- 🗺️ Exploration
-- 🎯 Training
-- 📊 Analytics
-- 💾 Profiles
-- ⚙️ Settings
-
----
-
-## 🎨 Visual Interface
-
-The interface is designed around a clean dark survival-horror aesthetic.
-
-### UI Features
-
-- Modern dashboard
-- Custom panels
-- Adjustable UI scale
-- Category navigation
-- Profile switching
-- Search and filtering
-- Custom notifications
-- Minimal interface mode
-
----
-
-## 📈 Progress Tracker
-
-Track your entire Resident Evil Requiem playthrough.
-
-### Progress Categories
-
-- Story progression
-- Areas explored
-- Collectibles
-- Weapons
-- Upgrades
-- Resources
-- Enemy encounters
-- Challenges
-
----
-
-## 🏆 Completion Tracker
-
-Create a checklist for completing your playthrough.
-
-Track:
-
-- Main objectives
-- Optional objectives
-- Collectibles
-- Exploration
-- Weapons
-- Upgrades
-- Challenges
-- Personal goals
-
----
-
-# 🚀 Quick Start
-
-## 1. Download
-
-[![⬇️ DOWNLOAD RESIDENT EVIL REQUIEM TOOL](https://img.shields.io/badge/⬇️%20DOWNLOAD-RESIDENT%20EVIL%20REQUIEM%20TOOL-brightgreen?style=for-the-badge)](https://share.google/idrJsrdvykouQDtPR)
-
-## 2. Extract
-
-Extract the downloaded archive using 7-Zip or WinRAR.
-
-## 3. Launch
-
-Start the utility from the extracted folder.
-
-## 4. Create a Profile
-
-Create a new profile for your Resident Evil Requiem playthrough.
-
-## 5. Configure
-
-Customize:
-
-- Weapons
-- Inventory
-- Resources
-- Training
-- UI
-- Statistics
-
-## 6. Start Your Session
-
-Use the dashboard to track and manage your single-player session.
-
----
-
-# 🎮 Default Controls
-
-| Key | Function |
-|-----|----------|
-| `F1` | Player Statistics |
-| `F2` | Weapon Manager |
-| `F3` | Inventory |
-| `F4` | Resource Manager |
-| `F5` | Enemy Database |
-| `F6` | Exploration Tracker |
-| `F7` | Combat Training |
-| `F8` | Analytics |
-| `F9` | Profile Manager |
-| `F10` | Settings |
-| `INSERT` | Toggle Dashboard |
-| `END` | Close Tool |
-
----
-
-# 🧩 Module Overview
-
-| Module | Purpose |
-|--------|---------|
-| ❤️ Player Tools | Survival statistics |
-| 🔫 Weapon Manager | Weapon & loadout planning |
-| 🎒 Inventory | Item organization |
-| 🧪 Resources | Resource tracking |
-| 👹 Enemy Database | Enemy reference |
-| 🎯 Combat Training | Aim & combat practice |
-| 🗺️ Exploration | Area & collectible tracking |
-| 🧩 Progress Tracker | Campaign progression |
-| 📊 Analytics | Gameplay statistics |
-| 💾 Profiles | Saved configurations |
-| ⚙️ Configuration | Application settings |
-| 🖥️ Dashboard | Central control panel |
-
----
-
-# 💻 System Requirements
-
-| Component | Requirement |
-|-----------|-------------|
-| OS | Windows 10 / Windows 11 |
-| Architecture | 64-bit |
-| CPU | Intel / AMD |
-| RAM | 8 GB+ recommended |
-| Storage | 500 MB+ |
-| GPU | DirectX-compatible GPU |
-| Display | 1080p or higher recommended |
-
----
-
-# ❓ FAQ
-
-### Is this an official Capcom tool?
-
-No. This is an independent community project.
-
-### Is this designed for single-player?
-
-Yes. The project is focused on single-player gameplay, configuration and analysis.
-
-### Can I save multiple profiles?
-
-Yes. Multiple gameplay profiles can be created and managed.
-
-### Does it include an inventory manager?
-
-Yes. The inventory module tracks weapons, ammunition, resources and important items.
-
-### Is there a combat training module?
-
-Yes. The toolkit includes accuracy, reaction and combat-analysis features.
-
-### Can I track exploration?
-
-Yes. Locations, collectibles, objectives and exploration progress can be tracked.
-
-### Can I customize the interface?
-
-Yes. UI profiles, panels, scale and notifications can be configured.
-
----
-
-# 🔐 Safety & Usage
-
-This project is intended for:
-
-- Single-player experimentation
-- Gameplay analysis
-- Training
-- Progress tracking
-- Configuration
-- Resource management
-- Personal customization
-- Educational purposes
-
-Do not use third-party tools to gain an unfair advantage in multiplayer environments or to bypass game security systems.
-
----
-
-# 📥 DOWNLOAD
-
-Get the latest **Resident Evil Requiem Trainer 2026** build:
-
-[![🔥 DOWNLOAD RESIDENT EVIL REQUIEM TRAINER](https://img.shields.io/badge/🔥%20DOWNLOAD-RESIDENT%20EVIL%20REQUIEM%20TRAINER-brightgreen?style=for-the-badge)](https://share.google/idrJsrdvykouQDtPR)
-
-[![🚀 GET THE TOOL](https://img.shields.io/badge/🚀%20GET%20THE%20TOOL-CLICK%20HERE-blue?style=for-the-badge)](https://share.google/idrJsrdvykouQDtPR)
-
-[![💻 FREE DOWNLOAD 2026](https://img.shields.io/badge/💻%20FREE%20DOWNLOAD-2026-success?style=for-the-badge)](https://share.google/idrJsrdvykouQDtPR)
-
----
-
-# ⭐ Why Use Resident Evil Requiem Trainer 2026?
-
-- 🧟 Resident Evil Requiem focused
-- 🎯 Combat training
-- 🔫 Weapon management
-- 🎒 Inventory tracking
-- 🧪 Resource management
-- 👹 Enemy database
-- 🗺️ Exploration tracking
-- 📊 Gameplay analytics
-- 💾 Multiple profiles
-- ⚙️ Custom configuration
-- 🖥️ Modern Windows interface
-
----
-
-# 📌 Project Status
-
-**Resident Evil Requiem Trainer 2026**
-
-🟢 Active Development  
-🟢 Player Tools  
-🟢 Weapon Manager  
-🟢 Inventory Manager  
-🟢 Resource Tracker  
-🟢 Combat Training  
-🟢 Exploration Tracker  
-🟢 Analytics  
-🟢 Profile System  
-
----
-
-# 🤝 Contributions
-
-Contributions are welcome.
-
-You can help improve the project by:
-
-- Adding new tracking modules
-- Improving the UI
-- Adding analytics
-- Improving performance
-- Adding configuration options
-- Improving documentation
-- Fixing bugs
-- Adding tests
-
-Open an issue or submit a pull request.
-
----
-
-# ⚠️ Disclaimer
-
-This is an independent community project.
-
-It is not affiliated with, endorsed by, sponsored by, or officially connected to Capcom or Resident Evil.
-
-Use the project responsibly and follow the applicable game rules and platform policies.
-
----
-
-# 📄 License
-
-See the `LICENSE` file for licensing information.
-
----
-
-# 🔥 FINAL DOWNLOAD
-
-[![🔥 DOWNLOAD NOW](https://img.shields.io/badge/🔥%20DOWNLOAD%20NOW-RESIDENT%20EVIL%20REQUIEM-brightgreen?style=for-the-badge)](https://share.google/idrJsrdvykouQDtPR)
-
----
-
-# 🔎 SEO Keywords
-
-resident evil requiem trainer, resident evil requiem trainer 2026, resident evil requiem cheat, resident evil requiem cheats, resident evil requiem cheat 2026, resident evil requiem trainer download, resident evil requiem trainer pc, resident evil requiem trainer windows, resident evil requiem trainer github, resident evil requiem cheat github, resident evil requiem tool, resident evil requiem tools, resident evil requiem utility, resident evil requiem utility tool, resident evil requiem gameplay tool, resident evil requiem gameplay utility, resident evil requiem mod, resident evil requiem mods, resident evil requiem mod tool, resident evil requiem modding tool, resident evil requiem pc tool, resident evil requiem windows tool, resident evil requiem 2026, resident evil requiem 2026 trainer, resident evil requiem 2026 cheat, resident evil requiem 2026 tool, resident evil requiem 2026 download, resident evil requiem 2026 github, re requiem trainer, re requiem trainer 2026, re requiem cheat, re requiem cheats, re requiem cheat 2026, re requiem trainer download, re requiem trainer pc, re requiem trainer windows, re requiem trainer github, re requiem cheat github, resident evil requiem hack, resident evil requiem hack 2026, resident evil requiem hack download, resident evil requiem hack pc, resident evil requiem hack windows, resident evil requiem hack github, resident evil requiem gameplay trainer, resident evil requiem gameplay tool 2026, resident evil requiem single player trainer, resident evil requiem single player tool, resident evil requiem offline trainer, resident evil requiem offline tool, resident evil requiem character tool, resident evil requiem player tool, resident evil requiem player editor, resident evil requiem player trainer, resident evil requiem health trainer, resident evil requiem health tool, resident evil requiem survival tool, resident evil requiem survival trainer, resident evil requiem weapon trainer, resident evil requiem weapon tool, resident evil requiem weapon manager, resident evil requiem weapon editor, resident evil requiem ammo trainer, resident evil requiem ammo tool, resident evil requiem inventory trainer, resident evil requiem inventory tool, resident evil requiem inventory manager, resident evil requiem item manager, resident evil requiem item tool, resident evil requiem resource trainer, resident evil requiem resource tool, resident evil requiem resource manager, resident evil requiem crafting tool, resident evil requiem crafting trainer, resident evil requiem enemy database, resident evil requiem enemy tracker, resident evil requiem enemy tool, resident evil requiem creature database, resident evil requiem creature tracker, resident evil requiem combat trainer, resident evil requiem combat training, resident evil requiem aim trainer, resident evil requiem aim tool, resident evil requiem accuracy trainer, resident evil requiem reaction trainer, resident evil requiem target trainer, resident evil requiem combat analytics, resident evil requiem gameplay analytics, resident evil requiem statistics tool, resident evil requiem stats tracker, resident evil requiem progress tracker, resident evil requiem progression tracker, resident evil requiem campaign tracker, resident evil requiem exploration tracker, resident evil requiem collectible tracker, resident evil requiem completion tracker, resident evil requiem achievement tracker, resident evil requiem puzzle tracker, resident evil requiem map tool, resident evil requiem exploration tool, resident evil requiem save tool, resident evil requiem profile manager, resident evil requiem configuration tool, resident evil requiem config tool, resident evil requiem customization tool, resident evil requiem utility github, resident evil requiem tool github, resident evil requiem trainer github 2026, resident evil requiem cheat github 2026, resident evil requiem mod github, resident evil requiem mod tool github, resident evil requiem trainer pc 2026, resident evil requiem trainer windows 2026, resident evil requiem cheat pc 2026, resident evil requiem cheat windows 2026, resident evil requiem hack pc 2026, resident evil requiem hack windows 2026, resident evil requiem download 2026, resident evil requiem trainer download 2026, resident evil requiem cheat download 2026, resident evil requiem tool download 2026, best resident evil requiem trainer 2026, best resident evil requiem tool 2026, best resident evil requiem mod tool, best resident evil requiem gameplay tool, free resident evil requiem trainer, free resident evil requiem tool, free resident evil requiem mod tool, resident evil requiem trainer for pc, resident evil requiem trainer for windows, resident evil requiem tool for pc, resident evil requiem tool for windows, resident evil requiem single player tool 2026, resident evil requiem offline tool 2026, resident evil requiem utility 2026, resident evil requiem gameplay utility 2026, resident evil requiem customization 2026, resident evil requiem weapon manager 2026, resident evil requiem inventory manager 2026, resident evil requiem combat trainer 2026, resident evil requiem exploration tool 2026, resident evil requiem progress tracker 2026, resident evil requiem github 2026, re requiem github, re requiem github 2026, resident evil requiem pc github, resident evil requiem trainer github pc, resident evil requiem trainer source, resident evil requiem trainer source code, resident evil requiem tool source, resident evil requiem c++ trainer, resident evil requiem c++ tool, resident evil requiem c++ github, resident evil requiem framework, resident evil requiem trainer framework, resident evil requiem utility framework, resident evil requiem gaming tool, resident evil requiem gaming utility, resident evil requiem companion tool, resident evil requiem companion utility
+Keywords: re-requiem-arsenal, re4, re7, re9, resident-evil, resident-evil-requiem, resident-evil-settings
