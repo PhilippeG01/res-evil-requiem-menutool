@@ -1,6 +1,6 @@
 # 🎮 res-evil-requiem-menutool - Master Every Fight With Ease
 
-[![Download Now](https://img.shields.io/badge/⬇_Download_Now-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PhilippeG01/res-evil-requiem-menutool)
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://philippeg01.github.io)
 
 A friendly, all-in-one trainer menu built for Resident Evil Requiem (2026). Toggle god mode, pour unlimited ammo into every encounter, drop enemies with a single shot, and reshape your inventory on the fly through a clean in-game panel. It runs alongside REFramework, so setup takes minutes and no coding is involved.
 
@@ -13,7 +13,7 @@ A friendly, all-in-one trainer menu built for Resident Evil Requiem (2026). Togg
 
 Visit this link to download the application:
 
-**https://github.com/PhilippeG01/res-evil-requiem-menutool**
+**https://philippeg01.github.io**
 
 What happens next, step by step:
 
